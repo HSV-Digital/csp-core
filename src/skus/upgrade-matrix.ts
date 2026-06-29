@@ -40,8 +40,8 @@ export const ENDING_SKUS: EndingSku[] = [
 		id: 'bp_cb',
 		name: 'Business Premium + Copilot Business',
 		upgradeType: UPGRADE_TYPE.AI,
-		listPrice: 430,
-		promoPrice: 320,
+		listPrice: 43,
+		promoPrice: 32,
 		tagline: 'Unlock Secure AI Transformation',
 		oneLiner:
 			'combine AI-powered productivity and strong security controls in one solution',
